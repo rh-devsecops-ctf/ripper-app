@@ -1,0 +1,57 @@
+{
+  "openapi" : "3.0.3",
+  "info" : {
+    "title" : "ripper API",
+    "version" : "1.0-SNAPSHOT"
+  },
+  "servers" : [ {
+    "url" : "http://localhost:8091",
+    "description" : "Auto generated value"
+  }, {
+    "url" : "http://0.0.0.0:8091",
+    "description" : "Auto generated value"
+  } ],
+  "paths" : {
+    "/shadow" : {
+      "post" : {
+        "tags" : [ "Example Resource" ],
+        "requestBody" : {
+          "content" : {
+            "text/plain" : {
+              "schema" : {
+                "type" : "string"
+              }
+            }
+          }
+        },
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "text/plain" : {
+                "schema" : {
+                  "type" : "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head" : {
+        "tags" : [ "Example Resource" ],
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "text/plain" : {
+                "schema" : {
+                  "type" : "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
